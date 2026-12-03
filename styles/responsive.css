@@ -1381,3 +1381,120 @@ img {
         margin-top: 70px;
     }
 }
+@media (max-width: 1024px) {
+    .saerto {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .saerto > div {
+        flex: none;
+        width: 100%;
+    }
+
+    .saerto img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+    }
+
+    .saerto > div p {
+        text-align: center;
+        padding: 20px 15px 40px;
+    }
+}
+@media (max-width: 1024px) {
+    .filterdiv {
+        max-width: 160px;
+    }
+
+    .pricerange {
+        width: 100%;
+    }
+}
+@media (max-width: 750px) {
+
+    .booking-section {
+        padding: 25px 15px;
+    }
+
+    .booking-main,
+    .booking-sidebar {
+        padding: 22px 16px;
+    }
+
+    .booking-content {
+        grid-template-columns: 1fr;
+    }
+
+    .calendar {
+        border-right: none;
+        border-bottom: 1px solid #c90019;
+        padding: 0 0 30px;
+    }
+
+    .time-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .booking-main h1 {
+        font-size: 24px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .time-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .calendar-grid {
+        gap: 12px 2px;
+    }
+
+}
+
+
+
+@media (max-width: 768px) {
+    .booking-section {
+        padding: 40px 15px;
+    }
+
+    .booking-title h1 {
+        font-size: 25px;
+    }
+
+    .booking-content {
+        grid-template-columns: 1fr;
+        padding: 22px 17px;
+        gap: 35px;
+    }
+
+    .time-section {
+        border-left: none;
+        border-top: 1px solid #eee;
+        padding-left: 0;
+        padding-top: 30px;
+    }
+}
+
+@media (max-width: 380px) {
+    .calendar-grid {
+        gap: 3px;
+    }
+
+    .date {
+        font-size: 12px;
+    }
+
+    .time-grid {
+        gap: 7px;
+    }
+
+    .time {
+        font-size: 12px;
+    }
+}
+

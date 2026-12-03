@@ -30,6 +30,7 @@ header{
     width: 100%;
     z-index: 10;
     background: transparent;
+    
 }
 .text1{
     color: white;
@@ -55,6 +56,10 @@ a{
 }
 .a1{
     font-size: 18px;
+}
+.main{
+  background-color:  black;
+  opacity: 0.5;
 }
 
 
